@@ -34,4 +34,4 @@ HD Camera uses the camera of the device to take photos and video and save in loc
 
 **Contact Us**
 
-If you have any questions regarding privacy while using the Apps, please contact us via email at ajfdovcx@gmail.com.
+If you have any questions regarding privacy while using the Apps, please contact us via email at cindyteamf@gmail.com.
